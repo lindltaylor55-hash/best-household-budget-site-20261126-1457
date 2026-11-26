@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Harlow Household Budget — November 2026</title>
+<meta name="description" content="A working household budget site for the Harlow family: dashboard, transactions, budgets, savings goals, bills, reports and planner tools — all offline, all on this device.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">$</span><span class="household">Household Budget</span></a>
+    <p class="month">November 2026</p>
+    <nav id="main-nav" aria-label="Main navigation"></nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>The Harlow Household Budget</strong> — a fictional family, real maths. Your edits are saved in this browser only, on this device, and never sent anywhere.</p>
+    <p><button class="btn small" id="reset-data" type="button">Reset to November starting figures</button></p>
+    <p class="muted">Built as a static site: no accounts, no tracking, no network requests.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
